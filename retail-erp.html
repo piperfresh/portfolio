@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retail ERP and store operations app case study | Abass Sulaimon</title>
+  <meta name="description" content="A Flutter app for store teams: daily tasks, stock, prices, supervisor visits and AI-checked shelf audits.">
+  <meta name="theme-color" content="#0b0d10">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Retail ERP and store operations app case study">
+  <meta property="og:description" content="A Flutter app for store teams: daily tasks, stock, prices, supervisor visits and AI-checked shelf audits.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d10'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23F6F4EF'%3EAS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav">
+    <a class="brand" href="../index.html" aria-label="Abass Sulaimon, home">AS<span>.</span></a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact" class="nav-cta">Let's talk ↗</a>
+    </nav>
+    <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+
+      <section class="case-hero">
+        <p class="mono">Case study · Retail operations</p>
+        <h1>Retail ERP and store operations app</h1>
+        <p class="lede">One app for the shop floor: the day's tasks, stock, prices, expiry dates, supervisor visits and shelf audits checked by AI.</p>
+      </section>
+
+      <dl class="case-facts">
+        <div><dt>Platform</dt><dd>iOS and Android</dd></div>
+        <div class="grow"><dt>Stack</dt><dd>Flutter, Riverpod, Dio, mobile_scanner, camera, local_auth</dd></div>
+        <div><dt>Stores</dt><dd><span class="todo">[NAME AND LINKS PENDING]</span></dd></div>
+      </dl>
+
+<figure class="art wide" role="img" aria-label="Diagram: a planogram beside a shelf photo, with two gaps on the real shelf flagged">
+<svg viewBox="0 0 480 340" aria-hidden="true">
+<text class="a-text-m" x="24" y="42">Planogram</text>
+<text class="a-text-m" x="252" y="42">Shelf photo</text>
+<rect class="a-card" x="24" y="56" width="204" height="228"/>
+<rect class="a-mute" x="40" y="72" width="28" height="44"/>
+<rect class="a-mute" x="76" y="72" width="28" height="44"/>
+<rect class="a-mute" x="112" y="72" width="28" height="44"/>
+<rect class="a-mute" x="148" y="72" width="28" height="44"/>
+<rect class="a-mute" x="184" y="72" width="28" height="44"/>
+<path class="a-line" d="M34 122 H218"/>
+<rect class="a-mute" x="40" y="142" width="28" height="44"/>
+<rect class="a-mute" x="76" y="142" width="28" height="44"/>
+<rect class="a-mute" x="112" y="142" width="28" height="44"/>
+<rect class="a-mute" x="148" y="142" width="28" height="44"/>
+<rect class="a-mute" x="184" y="142" width="28" height="44"/>
+<path class="a-line" d="M34 192 H218"/>
+<rect class="a-mute" x="40" y="212" width="28" height="44"/>
+<rect class="a-mute" x="76" y="212" width="28" height="44"/>
+<rect class="a-mute" x="112" y="212" width="28" height="44"/>
+<rect class="a-mute" x="148" y="212" width="28" height="44"/>
+<rect class="a-mute" x="184" y="212" width="28" height="44"/>
+<path class="a-line" d="M34 262 H218"/>
+<rect class="a-card" x="252" y="56" width="204" height="228"/>
+<rect class="a-mute" x="268" y="72" width="28" height="44"/>
+<rect class="a-mute" x="304" y="72" width="28" height="44"/>
+<rect class="a-mute" x="340" y="72" width="28" height="44"/>
+<rect class="a-dash" x="376" y="72" width="28" height="44"/>
+<rect class="a-mute" x="412" y="72" width="28" height="44"/>
+<path class="a-line" d="M262 122 H446"/>
+<rect class="a-mute" x="268" y="142" width="28" height="44"/>
+<rect class="a-dash" x="304" y="142" width="28" height="44"/>
+<rect class="a-mute" x="340" y="142" width="28" height="44"/>
+<rect class="a-mute" x="376" y="142" width="28" height="44"/>
+<rect class="a-mute" x="412" y="142" width="28" height="44"/>
+<path class="a-line" d="M262 192 H446"/>
+<rect class="a-mute" x="268" y="212" width="28" height="44"/>
+<rect class="a-mute" x="304" y="212" width="28" height="44"/>
+<rect class="a-mute" x="340" y="212" width="28" height="44"/>
+<rect class="a-mute" x="376" y="212" width="28" height="44"/>
+<rect class="a-mute" x="412" y="212" width="28" height="44"/>
+<path class="a-line" d="M262 262 H446"/>
+<text class="a-text" x="24" y="316">2 gaps found, corrective task opened</text>
+</svg>
+</figure>
+
+      <section class="case-block">
+        <h2>Context</h2>
+        <div>
+          <p>Store operators, department managers, supervisors and stock associates all work from this app. It connects them to the company's ERP while they stand on the shop floor.</p>
+          <p class="soft">A shift starts on the Today tab with priorities, urgent stock issues and expiring lots, and ends with a structured daily close. In between, staff scan barcodes for stock and price checks, raise replenishment and transfer requests, and work through ERP task lines.</p>
+        </div>
+      </section>
+
+      <section class="case-block">
+        <h2>The hard problem</h2>
+        <div>
+          <p>Head office designs how each shelf should look. Checking that every shelf in every branch matches is slow, and results vary with whoever does the checking.</p>
+          <p class="soft">The app had to make that check quick for staff and consistent across branches, and it had to work with photos taken by people in a hurry.</p>
+        </div>
+      </section>
+
+      <section class="case-block">
+        <h2>What I built</h2>
+        <ul class="case-list">
+          <li><strong>A guided camera.</strong> On-screen guides help staff frame gondolas, headers and end-caps the same way every time.</li>
+          <li><strong>Planogram comparison.</strong> The expected layout sits beside the real photo, so differences are easy to see.</li>
+          <li><strong>AI diagnostics.</strong> The analysis flags out-of-stock gaps, wrong facings and misplaced products.</li>
+          <li><strong>Automatic follow-up.</strong> A failed check opens a corrective task for the store without anyone typing it up.</li>
+          <li><strong>Supervisor visits.</strong> Walk-throughs score each sector on four levels, with photo evidence and branch-to-branch comparison.</li>
+          <li><strong>Biometric sign-in.</strong> Face or fingerprint unlock backed by public-key signatures, so shared store devices stay secure.</li>
+        </ul>
+      </section>
+
+      <section class="case-block flow">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><p class="mono">Step 1</p><p>Guided capture</p><p>Staff photograph the shelf inside the frame guides.</p></li>
+          <li><p class="mono">Step 2</p><p>Compared with the planogram</p><p>The photo is checked against the expected layout.</p></li>
+          <li><p class="mono">Step 3</p><p>Issues detected</p><p>Gaps, wrong facings and misplaced items are listed.</p></li>
+          <li><p class="mono">Step 4</p><p>Corrective task opened</p><p>The store gets a task with the photo attached.</p></li>
+        </ol>
+      </section>
+
+      <section class="case-block">
+        <h2>Result</h2>
+        <p class="todo">[RESULT — TO BE ADDED: for example branches using the app, audits per week, or time saved per audit]</p>
+      </section>
+
+      <nav class="case-next" aria-label="More work">
+        <a class="back" href="../index.html#work">← Back to all work</a>
+        <a class="next" href="panaceamed.html">Next: PanaceaMED ↗</a>
+      </nav>
+
+    </div>
+  </main>
+
+  <footer><div><strong>AS.</strong> Abass Sulaimon</div><div>Mobile Engineer · Flutter · Software Engineering</div><div>© 2026</div></footer>
+  <script src="../script.js" defer></script>
+</body>
+</html>

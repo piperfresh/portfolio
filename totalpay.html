@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TotalPay / WS Benefit case study | Abass Sulaimon</title>
+  <meta name="description" content="How TotalPay records attendance automatically with geofencing and an offline-first sync queue.">
+  <meta name="theme-color" content="#0b0d10">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="TotalPay / WS Benefit case study">
+  <meta property="og:description" content="How TotalPay records attendance automatically with geofencing and an offline-first sync queue.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d10'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23F6F4EF'%3EAS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav">
+    <a class="brand" href="../index.html" aria-label="Abass Sulaimon, home">AS<span>.</span></a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact" class="nav-cta">Let's talk ↗</a>
+    </nav>
+    <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+
+      <section class="case-hero">
+        <p class="mono">Case study · Payroll and attendance</p>
+        <h1><img class="app-icon" src="https://play-lh.googleusercontent.com/DHd0TqqGaVwdtK0v3aTSl-hOMFZg0vXGfwBC2dV-FRpYVJlT9jWKDfuJ8pjm0dhuqAMtNbngdNzz1ilk_b8H1HA=s256" alt="" width="60" height="60" referrerpolicy="no-referrer" onerror="this.remove()">TotalPay / WS Benefit</h1>
+        <p class="lede">Attendance that records itself when staff arrive at the office, and still gets every event right when the phone is offline.</p>
+      </section>
+
+      <dl class="case-facts">
+        <div><dt>Platform</dt><dd>iOS and Android</dd></div>
+        <div class="grow"><dt>Stack</dt><dd>Flutter, BLoC, Dio, OIDC with PKCE, GrowthBook, geolocator</dd></div>
+        <div><dt>Stores</dt><dd><a href="https://apps.apple.com/us/app/ws-benefit/id6766179431" target="_blank" rel="noopener">App Store</a> · <a href="https://play.google.com/store/apps/details?id=app.organogram.payroll" target="_blank" rel="noopener">Google Play</a></dd></div>
+      </dl>
+
+<figure class="art wide" role="img" aria-label="Diagram: a phone crossing a 20 metre boundary around the office creates clock events, which sync or wait in a queue">
+<svg viewBox="0 0 480 340" aria-hidden="true">
+<circle class="a-tint" cx="150" cy="172" r="95"/>
+<circle class="a-dash" cx="150" cy="172" r="95"/>
+<text class="a-text-m" x="150" y="62" text-anchor="middle">20 m boundary</text>
+<rect class="a-card" x="128" y="150" width="44" height="44"/>
+<rect class="a-mute" x="136" y="158" width="10" height="10"/><rect class="a-mute" x="154" y="158" width="10" height="10"/>
+<rect class="a-mute" x="136" y="176" width="10" height="10"/><rect class="a-mute" x="154" y="176" width="10" height="10"/>
+<text class="a-text-m" x="150" y="214" text-anchor="middle">Office</text>
+<path class="a-acc-line" d="M26 308 L90 238"/>
+<circle class="a-dark" cx="26" cy="308" r="4"/>
+<circle class="a-acc" cx="90" cy="238" r="6"/>
+<rect class="a-card" x="280" y="70" width="176" height="200"/>
+<text class="a-text" x="296" y="98">Clock events</text>
+<path class="a-rule" d="M280 112 H456"/>
+<circle class="a-acc" cx="300" cy="138" r="4"/><text class="a-text" x="312" y="142">08:58 In</text><text class="a-text-m" x="444" y="142" text-anchor="end">synced</text>
+<path class="a-rule" d="M296 158 H440"/>
+<circle class="a-acc" cx="300" cy="182" r="4"/><text class="a-text" x="312" y="186">17:04 Out</text><text class="a-text-m" x="444" y="186" text-anchor="end">synced</text>
+<path class="a-rule" d="M296 202 H440"/>
+<circle class="a-ring" cx="300" cy="226" r="4"/><text class="a-text" x="312" y="230">08:57 In</text><text class="a-text-m" x="444" y="230" text-anchor="end">queued</text>
+</svg>
+</figure>
+
+      <section class="case-block">
+        <h2>Context</h2>
+        <div>
+          <p>TotalPay is the employee side of a payroll platform. Staff open it to read payslips line by line, covering earnings, deductions, tax and employer contributions, and to request loans, salary advances, expense claims and overtime.</p>
+          <p class="soft">It also records attendance. That module was the difficult one.</p>
+        </div>
+      </section>
+
+      <section class="case-block">
+        <h2>The hard problem</h2>
+        <div>
+          <p>Clocking had to happen without the employee doing anything, and without draining the battery by polling GPS all day.</p>
+          <p class="soft">Phones work against that. The operating system suspends background apps, signal drops in lifts and car parks, and batteries die mid-commute. A clock-in that goes missing, or is sent twice, turns into a pay dispute.</p>
+        </div>
+      </section>
+
+      <section class="case-block">
+        <h2>What I built</h2>
+        <ul class="case-list">
+          <li><strong>Geofenced clocking.</strong> The app registers a 20 m boundary around the office with the operating system, which wakes it only when the boundary is crossed.</li>
+          <li><strong>A local event queue.</strong> Every clock event is saved on the device first, with its own UUID and a UTC timestamp.</li>
+          <li><strong>A sync worker.</strong> It retries through connection drops, and uploads are idempotent, so a repeated send never creates a second record.</li>
+          <li><strong>Reconciliation on restart.</strong> If the phone was off during a crossing, the app spots the mismatch on next launch and asks the employee to confirm the missed event.</li>
+          <li><strong>A manual fallback.</strong> A slide-to-clock control checks live GPS against the office boundary before accepting.</li>
+          <li><strong>A remote switch.</strong> The whole module sits behind a feature flag, so it can be turned on per organisation without a release.</li>
+        </ul>
+      </section>
+
+      <section class="case-block flow">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><p class="mono">Step 1</p><p>Boundary crossed</p><p>The OS wakes the app on entry or exit.</p></li>
+          <li><p class="mono">Step 2</p><p>Saved on device</p><p>Event stored with a UUID and UTC time.</p></li>
+          <li><p class="mono">Step 3</p><p>Synced with retries</p><p>The worker sends when a connection exists.</p></li>
+          <li><p class="mono">Step 4</p><p>Recorded once</p><p>The server ignores any UUID it already holds.</p></li>
+        </ol>
+      </section>
+
+      <section class="case-block">
+        <h2>Result</h2>
+        <p class="todo">[RESULT — TO BE ADDED: for example organisations using clocking, events synced, or disputes avoided]</p>
+      </section>
+
+      <nav class="case-next" aria-label="More work">
+        <a class="back" href="../index.html#work">← Back to all work</a>
+        <a class="next" href="retail-erp.html">Next: Retail ERP and store operations ↗</a>
+      </nav>
+
+    </div>
+  </main>
+
+  <footer><div><strong>AS.</strong> Abass Sulaimon</div><div>Mobile Engineer · Flutter · Software Engineering</div><div>© 2026</div></footer>
+  <script src="../script.js" defer></script>
+</body>
+</html>

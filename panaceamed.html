@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PanaceaMED case study | Abass Sulaimon</title>
+  <meta name="description" content="A Flutter app for doctors: agenda, patient records, digitally signed prescriptions and branch cash control.">
+  <meta name="theme-color" content="#0b0d10">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="PanaceaMED case study">
+  <meta property="og:description" content="A Flutter app for doctors: agenda, patient records, digitally signed prescriptions and branch cash control.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d10'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23F6F4EF'%3EAS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav">
+    <a class="brand" href="../index.html" aria-label="Abass Sulaimon, home">AS<span>.</span></a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact" class="nav-cta">Let's talk ↗</a>
+    </nav>
+    <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+
+      <section class="case-hero">
+        <p class="mono">Case study · Healthcare · Latin America</p>
+        <h1><img class="app-icon" src="https://play-lh.googleusercontent.com/3VMpYc3gD4JETsjjPA5h-_tf-db7dowsBQmigMPJ0ICzKRy1uz3nbHUGSDuerIIRTw80ZEqA_Qb7R5sV_J7P=s256" alt="" width="60" height="60" referrerpolicy="no-referrer" onerror="this.remove()">PanaceaMED</h1>
+        <p class="lede">A doctor's whole practice on a phone: agenda, patient records, signed prescriptions and the day's takings, across every clinic they work in.</p>
+      </section>
+
+      <dl class="case-facts">
+        <div><dt>Platform</dt><dd>iOS and Android</dd></div>
+        <div class="grow"><dt>Stack</dt><dd>Flutter, Provider, GetIt, stream-based API layer, secure storage, local_auth</dd></div>
+        <div><dt>Downloads</dt><dd>500+ on Google Play</dd></div>
+        <div><dt>Stores</dt><dd><a href="https://apps.apple.com/us/app/panaceamed/id1556106868" target="_blank" rel="noopener">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.panaceamed.app" target="_blank" rel="noopener">Google Play</a></dd></div>
+      </dl>
+
+<figure class="art wide" role="img" aria-label="Diagram: a signed prescription becomes a PDF and is shared to the patient's phone">
+<svg viewBox="0 0 480 340" aria-hidden="true">
+<rect class="a-card" x="70" y="34" width="200" height="276"/>
+<text class="a-title" x="90" y="78">Rx</text>
+<rect class="a-mute" x="90" y="94" width="120" height="8"/>
+<rect class="a-mute" x="90" y="110" width="160" height="8"/>
+<path class="a-rule" d="M90 134 H250"/>
+<rect class="a-mute" x="90" y="150" width="14" height="14"/><rect class="a-mute" x="114" y="150" width="110" height="6"/><rect class="a-mute" x="114" y="160" width="70" height="4"/>
+<rect class="a-mute" x="90" y="178" width="14" height="14"/><rect class="a-mute" x="114" y="178" width="130" height="6"/><rect class="a-mute" x="114" y="188" width="90" height="4"/>
+<rect class="a-mute" x="90" y="206" width="14" height="14"/><rect class="a-mute" x="114" y="206" width="96" height="6"/><rect class="a-mute" x="114" y="216" width="60" height="4"/>
+<path class="a-acc-line" d="M96 268 c10 -20 18 -20 22 -4 s10 14 18 -6 s12 -10 16 4 s14 8 30 -8"/>
+<path class="a-line" d="M90 278 H210"/>
+<text class="a-text-m" x="90" y="296">Signed</text>
+<rect class="a-dark" x="222" y="20" width="64" height="26" rx="13"/>
+<text class="a-text-inv" x="254" y="38" text-anchor="middle">PDF</text>
+<path class="a-acc-line" d="M286 172 H338 M328 162 L340 172 L328 182"/>
+<rect class="a-card" x="356" y="112" width="64" height="118" rx="9"/>
+<rect class="a-mute" x="368" y="128" width="40" height="52"/>
+<rect class="a-mute" x="368" y="188" width="28" height="5"/>
+<text class="a-text-m" x="388" y="252" text-anchor="middle">Patient</text>
+</svg>
+</figure>
+
+      <section class="case-block">
+        <h2>Context</h2>
+        <div>
+          <p>PanaceaMED serves doctors and clinic staff, mainly in Argentina. Many of them practise at several institutions and move between branches during the week.</p>
+          <p class="soft">The app covers the working day: appointments and walk-ins, patient search by national ID, the health record with episodes, history and automatic BMI, prescriptions, and a cash register for each branch.</p>
+        </div>
+      </section>
+
+      <section class="case-block">
+        <h2>The hard problem</h2>
+        <div>
+          <p>A prescription written on a phone has to be accepted at a pharmacy. It needs the doctor's signature and credentials, and the patient needs it in hand before leaving the room.</p>
+          <p class="soft">Everything else depends on which clinic the doctor is in. Showing the wrong branch's agenda or cash total is a serious error in a medical app.</p>
+        </div>
+      </section>
+
+      <section class="case-block">
+        <h2>What I built</h2>
+        <ul class="case-list">
+          <li><strong>Prescription issuing.</strong> The doctor picks drugs from the medication catalogue and sets dosage, quantity and instructions. Patient and doctor details fill in automatically.</li>
+          <li><strong>Signing and PDF.</strong> The doctor's digital signature is applied, and the official PDF renders inside the app.</li>
+          <li><strong>Sharing.</strong> One tap sends the PDF by WhatsApp, email or message.</li>
+          <li><strong>Company and branch switching.</strong> Choosing a branch re-scopes the agenda, patient list and cash balances straight away.</li>
+          <li><strong>Agenda rules.</strong> Booking checks capacity before allowing a walk-in or overbooked slot, and tracks confirmed, attended, absent and cancelled.</li>
+          <li><strong>Biometric unlock.</strong> Face ID or fingerprint, with credentials held in encrypted storage.</li>
+        </ul>
+      </section>
+
+      <section class="case-block flow">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><p class="mono">Step 1</p><p>Prescription drafted</p><p>Drugs, dosage and instructions are chosen from the patient's record.</p></li>
+          <li><p class="mono">Step 2</p><p>Signed</p><p>The doctor's signature and licence details are attached.</p></li>
+          <li><p class="mono">Step 3</p><p>Rendered as PDF</p><p>The document is previewed in the app.</p></li>
+          <li><p class="mono">Step 4</p><p>Shared with the patient</p><p>It reaches their phone before they leave.</p></li>
+        </ol>
+      </section>
+
+      <section class="case-block">
+        <h2>Result</h2>
+        <p class="todo">[RESULT — TO BE ADDED: for example doctors using the app, prescriptions issued, or clinics covered]</p>
+      </section>
+
+      <nav class="case-next" aria-label="More work">
+        <a class="back" href="../index.html#work">← Back to all work</a>
+        <a class="next" href="totalpay.html">Next: TotalPay / WS Benefit ↗</a>
+      </nav>
+
+    </div>
+  </main>
+
+  <footer><div><strong>AS.</strong> Abass Sulaimon</div><div>Mobile Engineer · Flutter · Software Engineering</div><div>© 2026</div></footer>
+  <script src="../script.js" defer></script>
+</body>
+</html>
